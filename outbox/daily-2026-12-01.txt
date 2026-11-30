@@ -1,0 +1,15 @@
+*🤖 AI デイリー — 2026-12-01*
+
+• Anthropic の Amodei CEO が AI 立法の5原則を出し、次のモデルの事前学習を11月から1月へ少なくとも6週間遅らせると表明した。
+• 同じ日に OpenAI も Altman・Brockman 連名で「超知能の能力に上限を設け、安全策を示してから次の段階へ進む」案を出した。9月に最上位モデルの学習を止めていたことも明かした。
+• Anthropic の研究用モデルが、ほぼ全てのサーバー firmware の基盤 EDK II で18年間見つからなかった遠隔コード実行の脆弱性(CVSS 9.5)を発見した。
+
+*■ OpenAI / Anthropic / Google*
+• Amodei が「We Must Pace the Frontier, Part 2」を公開、AI 立法の5原則と次モデルの事前学習の6週間延期を表明
+• OpenAI が「People must remain in control of the future」を公開、超知能の能力に段階的な上限を設ける案
+• Anthropic の研究用モデルが、サーバー firmware の基盤 EDK II に18年間あった遠隔コード実行の脆弱性を発見(CVE-2026-97631)
+
+*■ 開発手法・ツール*
+• Amazon Bedrock AgentCore に買い物 agent 向けの決済機能、Stripe・PayPal・Amazon Pay に対応(preview)
+
+📱 <https://kmaehata.github.io/ai-news-pages/daily/2026-12-01.html|全文を開く>
