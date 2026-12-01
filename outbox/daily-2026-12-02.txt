@@ -1,0 +1,18 @@
+*🤖 AI デイリー — 2026-12-02*
+
+• Anthropic が、未公開の Claude が見つけた格子暗号の4本の論文を公開した。ML-KEM・ML-DSA の土台の問題に対する理論上の量子攻撃だが、実用上の脅威ではないとしている。
+• AWS re:Invent で、Claude Managed Agents の Amazon Bedrock 版が beta で始まった。AWS AI Factories を使い、Claude を顧客のデータセンターで動かせるようにするとも発表された。
+• Amazon が初の open weight モデル Ergo(1.1T パラメータの MoE、coding 向け)を公開した。Bedrock での価格は入力100万 token あたり $1。
+
+*■ OpenAI / Anthropic / Google*
+• Anthropic が格子暗号の論文4本を公開、未公開の Claude が ML-KEM・ML-DSA の土台の問題に理論上の量子攻撃を発見(報道ベース)
+• Claude Managed Agents が Amazon Bedrock で beta 公開、AWS AI Factories で Claude を顧客のデータセンターに置く計画も
+
+*■ その他のモデル発表*
+• Amazon が初の open weight モデル Ergo を公開、1.1T パラメータの MoE で coding agent 向け(報道ベース)
+
+*■ 開発手法・ツール*
+• Claude Code v2.1.333 — /code-review が REVIEW.md に従うように、workflow の agent を1つずつ止められるように
+• AWS が agent の行動を外から縛る Greenlight と、Bedrock の利用額の上限を preview で発表(報道ベース)
+
+📱 <https://kmaehata.github.io/ai-news-pages/daily/2026-12-02.html|全文を開く>
