@@ -1,6 +1,14 @@
 [
  {
   "kind": "daily",
+  "id": "2026-12-03",
+  "date": "2026-12-03",
+  "title": "AI デイリー — 2026-12-03",
+  "path": "daily/2026-12-03.html",
+  "lead": "OpenAI が常駐型 agent の Dots を、月 $20 の ChatGPT Plus に全世界で広げ、EEA・英国・スイスでも使えるようにした。"
+ },
+ {
+  "kind": "daily",
   "id": "2026-12-02",
   "date": "2026-12-02",
   "title": "AI デイリー — 2026-12-02",

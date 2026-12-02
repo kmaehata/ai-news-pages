@@ -1,0 +1,15 @@
+*🤖 AI デイリー — 2026-12-03*
+
+• OpenAI が常駐型 agent の Dots を、月 $20 の ChatGPT Plus に全世界で広げ、EEA・英国・スイスでも使えるようにした。
+• Google が音声モデル Gemini 4 Live と Gemini 4 Live Translate を公開した。最初の音声が返るまでの時間は Gemini 3.8 Live の3分の1以下とする。
+• Codex CLI 0.173.0 で、hook が失敗したらツールの実行を止められるようになった。
+
+*■ OpenAI / Anthropic / Google*
+• OpenAI が Dots を ChatGPT Plus に全世界で開放、EEA・英国・スイスでも提供開始(報道ベース)
+• Google が Gemini 4 Live と Gemini 4 Live Translate を公開、最初の音声までの時間を3分の1以下に
+
+*■ 開発手法・ツール*
+• Codex CLI 0.173.0 — hook の失敗でツールの実行を止められるように、MCP の接続を共有
+• Claude Code v2.1.334 — /code-review がフォルダごとの REVIEW.md に対応
+
+📱 <https://kmaehata.github.io/ai-news-pages/daily/2026-12-03.html|全文を開く>
