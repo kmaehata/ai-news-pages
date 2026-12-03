@@ -1,0 +1,21 @@
+*🤖 AI デイリー — 2026-12-04*
+
+• OpenAI と SpaceX が合意し、Cursor から名前を変えた Grok Build で GPT-6 系のモデルが引き続き使えることになった(報道ベース)。
+• MiniMax が 2.74T パラメータの MiniMax M4 を公開した。Huawei Ascend で動かすことを前提にしたモデルで、weights は「近日公開」とする。
+• Claude Code v2.1.335 で、terminal から remote MCP サーバーを claude.ai の connector として追加できるようになった。Claude Platform の Terraform provider も beta で公開された。
+
+*■ OpenAI / Anthropic / Google*
+• OpenAI と SpaceX が合意、Grok Build(旧 Cursor)で GPT-6 系を引き続き提供(報道ベース)
+• OpenAI・Anthropic・Google など8社が耐量子暗号への移行を急ぐよう呼びかける共同声明
+
+*■ その他のモデル発表*
+• MiniMax が MiniMax M4 を公開、2.74T パラメータで Huawei Ascend 向け(報道ベース)
+
+*■ 開発手法・ツール*
+• Claude Code v2.1.335・v2.1.336 — terminal から remote MCP を connector として追加、Interrupt hook など
+• Claude Platform の Terraform provider が beta で公開
+
+*■ IT フリーランス市場*
+• 🇯🇵 エン調査: 11月の IT フリーランス案件の月額平均単価は 78.1万円、セキュリティエンジニアが前月比 +4.2%
+
+📱 <https://kmaehata.github.io/ai-news-pages/daily/2026-12-04.html|全文を開く>

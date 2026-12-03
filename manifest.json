@@ -1,6 +1,14 @@
 [
  {
   "kind": "daily",
+  "id": "2026-12-04",
+  "date": "2026-12-04",
+  "title": "AI デイリー — 2026-12-04",
+  "path": "daily/2026-12-04.html",
+  "lead": "OpenAI と SpaceX が合意し、Cursor から名前を変えた Grok Build で GPT-6 系のモデルが引き続き使えることになった(報道ベース)。"
+ },
+ {
+  "kind": "daily",
   "id": "2026-12-03",
   "date": "2026-12-03",
   "title": "AI デイリー — 2026-12-03",
