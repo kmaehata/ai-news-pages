@@ -1,0 +1,20 @@
+*🤖 AI デイリー — 2026-12-05*
+
+• Alibaba が Qwen4 で初めての open weight モデル Qwen4-35B-A3B を Apache 2.0 で公開した。動くパラメータは約 3B で、context は100万 token(報道ベース)。
+• Codex CLI 0.174.0 で、terminal から Cloud のチャットを始めたり再開したりできるようになった。手元と Cloud の task をまとめて見る画面も入った。
+• HighClass の集計では、7〜12月の相談案件1,400件のうち 57.1% が出社か常駐を想定していた。
+
+*■ OpenAI / Anthropic / Google*
+• Claude Enterprise の Inference hooks で、アップロードされたファイルも検査できるように(beta)
+
+*■ その他のモデル発表*
+• Alibaba が Qwen4 初の open weight モデル Qwen4-35B-A3B を公開(報道ベース)
+
+*■ 開発手法・ツール*
+• Codex CLI 0.174.0 — terminal から Cloud のチャットを開始・再開、手元と Cloud の task を一覧する Agent Command Center
+• Claude Code v2.1.337 — git の URL を貼って plugin を入れる /plugin install、skill を background で実行
+
+*■ IT フリーランス市場*
+• 🇯🇵 HighClass 集計: 7/1〜12/3 の相談案件1,400件のうち 57.1% が出社・常駐を想定
+
+📱 <https://kmaehata.github.io/ai-news-pages/daily/2026-12-05.html|全文を開く>
