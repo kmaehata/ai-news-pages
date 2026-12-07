@@ -1,0 +1,12 @@
+*🤖 AI デイリー — 2026-12-08*
+
+• Anthropic が社会科学者 400人に Claude Code を配った RCT の結果を公開。研究の着手は 14% 増えたが、6か月では論文の数も質も変わらなかった。
+• Claude Code v2.1.339 で、auto mode の組み込みの安全チェックが終わることを知らせる警告が入った。Anthropic に直接つなぐ人と gateway 経由の人は確認を。
+
+*■ OpenAI / Anthropic / Google*
+• Anthropic が coding agent と社会科学の RCT を公開: 研究の着手は 14% 増、論文の数と質は変わらず
+
+*■ 開発手法・ツール*
+• Claude Code v2.1.339 — auto mode の組み込み安全チェック終了の警告、Bedrock・Vertex・Foundry で Haiku 5.5
+
+📱 <https://kmaehata.github.io/ai-news-pages/daily/2026-12-08.html|全文を開く>
