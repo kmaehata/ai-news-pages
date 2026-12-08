@@ -1,0 +1,14 @@
+*🤖 AI デイリー — 2026-12-09*
+
+• Anthropic が利用規約を改定し、広く使われる暗号を破る新しい手法の開発に Claude を使うことを禁止。Opus 5.5・Fable 5.2・Mythos 5.2 で検知も始めた。
+• Google が画像モデル Nano Banana 3 を公開。部分の編集、レイヤー分割、透過背景、SVG 出力に対応し、API の価格は 1K で $0.034 のまま。
+• Claude Managed Agents で、agent が秘密情報なしに自分の身元で MCP サーバーを呼べる workload authorization grants が beta に。
+
+*■ OpenAI / Anthropic / Google*
+• Anthropic が利用規約を改定、暗号を破る新手法の開発に Claude を使うことを禁止
+• Google が画像モデル Nano Banana 3 を公開、部分の編集・レイヤー分割・SVG 出力
+
+*■ 開発手法・ツール*
+• Claude Managed Agents に workload authorization grants(beta)、agent が自分の身元で MCP サーバーを呼ぶ
+
+📱 <https://kmaehata.github.io/ai-news-pages/daily/2026-12-09.html|全文を開く>

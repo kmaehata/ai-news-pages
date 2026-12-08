@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="light dark">
+<title>AI デイリー — 2026-12-09</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--text:#1d2129;--sub:#5b6370;--line:#e3e6ea;--accent:#2f6fed;--op-bg:#fff7e6;--op-line:#f0b429;--lead-bg:#eef3ff}
+@media (prefers-color-scheme:dark){:root{--bg:#111316;--card:#1b1e23;--text:#e8eaed;--sub:#9aa3ae;--line:#2c3036;--accent:#7aa5ff;--op-bg:#2a2414;--op-line:#c9962a;--lead-bg:#1a2233}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;font-size:16px;line-height:1.75;-webkit-text-size-adjust:100%}
+.wrap{max-width:720px;margin:0 auto;padding:16px 16px 48px}
+header{padding:8px 0 12px}
+.kind{font-size:13px;color:var(--sub);letter-spacing:.04em}
+h1{font-size:22px;line-height:1.4;margin:4px 0 0}
+.lead{background:var(--lead-bg);border-radius:14px;padding:14px 16px;margin:12px 0 8px}
+.lead ul{margin:0;padding-left:1.2em}
+.lead li{margin:2px 0}
+nav{display:flex;gap:8px;overflow-x:auto;padding:8px 0 4px;margin:0 -16px;padding-left:16px;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:none;font-size:13px;color:var(--accent);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 12px;text-decoration:none;white-space:nowrap}
+section{margin-top:28px;scroll-margin-top:12px}
+h2{font-size:18px;margin:0 0 10px;padding-left:10px;border-left:4px solid var(--accent);line-height:1.4}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0}
+.card .tag{display:inline-block;font-size:12px;color:var(--sub);margin-bottom:2px}
+.card h3{font-size:16px;line-height:1.5;margin:0 0 6px}
+.card h3 a{color:var(--text);text-decoration:none}
+.card p{margin:0;color:var(--text)}
+.card .src{display:inline-block;margin-top:8px;font-size:13px;color:var(--accent);text-decoration:none;word-break:break-all}
+.opinion{background:var(--op-bg);border-left:4px solid var(--op-line);border-radius:10px;padding:12px 14px;margin:12px 0}
+.opinion b{display:block;font-size:13px;margin-bottom:4px}
+.conf{font-size:12px;color:var(--sub);margin-top:6px}
+.review{background:var(--card);border:1px dashed var(--line);border-radius:14px;padding:12px 16px}
+.notes{font-size:13px;color:var(--sub);margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
+.list a{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin:10px 0;color:var(--text);text-decoration:none}
+.list .d{font-size:12px;color:var(--sub)}
+.list .t{font-weight:600}
+.list .l{font-size:14px;color:var(--sub);margin-top:2px}
+footer{margin-top:32px;font-size:13px}
+footer a{color:var(--accent)}
+</style></head>
+<body><div class="wrap"><header><div class="kind">🤖 AI・フリーランス デイリー</div><h1>AI デイリー — 2026-12-09</h1></header><div class="lead"><ul><li>Anthropic が利用規約を改定し、広く使われる暗号を破る新しい手法の開発に Claude を使うことを禁止。Opus 5.5・Fable 5.2・Mythos 5.2 で検知も始めた。</li><li>Google が画像モデル Nano Banana 3 を公開。部分の編集、レイヤー分割、透過背景、SVG 出力に対応し、API の価格は 1K で $0.034 のまま。</li><li>Claude Managed Agents で、agent が秘密情報なしに自分の身元で MCP サーバーを呼べる workload authorization grants が beta に。</li></ul></div><nav><a href="#s0">OpenAI / Anthropic / Google</a><a href="#s1">開発手法・ツール</a></nav><section id="s0"><h2>OpenAI / Anthropic / Google</h2><div class="card"><h3><a href="https://claude.com/changelog/cyber-safeguards-cryptanalysis">Anthropic が利用規約を改定、暗号を破る新手法の開発に Claude を使うことを禁止</a></h3><p>12/8 公開、同日から適用。広く使われる暗号を破る新しい(または改良した)手法の開発と、暗号の安全性が依って立つ数学の問題を解くことを利用規約で禁じた。対象は現在の標準アルゴリズム、その耐量子版、安全な通信プロトコルの設計への攻撃の研究。<br>検知の仕組みは Claude Opus 5.5・Fable 5.2・Mythos 5.2 で稼働中で、Cyber Verification Program の参加者を含む全顧客に適用する。Opus のセッションの 0.006% 未満に影響する見込み。<br>アプリへの暗号の組み込み、暗号コードのバグ探し、古い cipher suite や弱い乱数 seed の修正は対象外。ただし新しい暗号の設計や整数論・計算量理論の研究が誤って止められることがあると認めており、Claude Code では /feedback で報告できる。12/5 の OpenAI との共同声明(暗号の弱点の発見)を受けた措置。</p><a class="src" href="https://claude.com/changelog/cyber-safeguards-cryptanalysis">ソースを開く ↗</a></div><div class="card"><h3><a href="https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3">Google が画像モデル Nano Banana 3 を公開、部分の編集・レイヤー分割・SVG 出力</a></h3><p>12/8 発表。生成よりも細かい編集に重点を置いた画像モデル。指定した物や領域だけを prompt・スケッチ・マスクで直す、画像を背景・図形・文字のレイヤーに分ける、HEX 指定の色替えやフォント指定、透過背景・切り抜き、API での編集可能な文字を含むレイヤー付き SVG 出力に対応する。<br>1K・2K をそのまま生成し、4K・8K へ拡大できる。複数回の編集でも人物や商品の見た目を保つ。<br>Gemini アプリ、Search、Flow、Google Pics、Antigravity に順次提供し、企業向けには API で一般提供。価格は Nano Banana 2.1 と同じ 1K で 1枚 $0.034。出力には SynthID と C2PA が付く。</p><a class="src" href="https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3">ソースを開く ↗</a></div></section><section id="s1"><h2>開発手法・ツール</h2><div class="card"><h3><a href="https://platform.claude.com/docs/en/managed-agents/workload-authorization-grants">Claude Managed Agents に workload authorization grants(beta)、agent が自分の身元で MCP サーバーを呼ぶ</a></h3><p>12/8 のリリースノート。特定の利用者の代理ではない agent(例: 新しい問い合わせを全件仕分ける agent)が、OAuth で守られた MCP サーバーを agent 自身の身元で呼べる。token や秘密情報を作って保管・更新する必要がない。IETF の Workload Authorization Grant の草案に沿う。<br>vault に type: wag の credential を作り、返ってくる issuer URL を MCP サーバー側の認可サーバーに登録すると、Anthropic が短命の JWT を署名して access token と交換する。token は agent ごとに分かれる。利用は申請制。<br>同日、複数の組織をまとめて管理する Centralized Management が beta を終え、Admin API key を全組織に効くように作れるようになった。</p><a class="src" href="https://platform.claude.com/docs/en/managed-agents/workload-authorization-grants">ソースを開く ↗</a></div></section><div class="notes">確認した主な情報源: anthropic.com/news、claude.com/changelog、platform.claude.com のリリースノート(12/8)、cloud.google.com の Nano Banana 3 発表、npm の @anthropic-ai/claude-code・@openai/codex、WebSearch による OpenAI・Google・その他各社・開発ツール・IT フリーランス市場(国内・海外)の調査。この環境からは cnbc.com、blog.google、antigravity.google に接続できなかった。見送り: OpenAI の滑らかな4次元 Poincaré 予想の反証とする論文6本(12/4 発表で対象期間外、未査読)、Claude Code v2.1.340(12/8 に npm へ公開されたが CHANGELOG が未掲載で内容を確認できず)、Codex CLI 0.176.0 は alpha のみ、Z.ai の GLM 5.3 Flash Cybersecurity(集計サイトのみで一次情報なし)、Gemini 広告チームの求人報道(公式発表ではない)、Mistral Large 4 の open weight(10/29 で過去)。IT フリーランス市場は直近72時間で、フリーランスボードのクラウドエンジニア案件集計(12/7、送信済みの 12/8 で見送った定例集計)と メリービズの調査(12/4、対象期間外)以外に新しい調査や制度の動きは見つからなかった。</div><footer><a href="../index.html">← これまでの一覧</a></footer></div></body></html>
