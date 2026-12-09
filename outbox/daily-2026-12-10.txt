@@ -1,0 +1,17 @@
+*🤖 AI デイリー — 2026-12-10*
+
+• Google が Gemini agent を全世界の企業向けに提供開始。管理者は Claude Opus 5.5・Sonnet 5.5 を選べ、OpenAI のモデルも来週 preview で入る。
+• OpenAI が ChatGPT の Dots に専用のメールアドレスを付ける Dotmail を開始。メールで仕事を頼み、Dot が自分のアドレスで返信する。
+• Claude の Messages API で async tools が一般提供に。遅いツールの結果を待たずに Claude が作業を続けられる。
+
+*■ OpenAI / Anthropic / Google*
+• Google が Gemini agent を全世界の企業向けに提供開始、Claude Opus 5.5・Sonnet 5.5 も選択可能に
+• OpenAI が Dotmail を開始、ChatGPT の Dots が自分のメールアドレスを持てるように
+• Claude Tag in Slack が一般提供に
+
+*■ 開発手法・ツール*
+• Claude API で async tools が一般提供、遅いツールを待たずに Claude が作業を続ける
+• Claude Code v2.1.340・v2.1.341 — sandbox が SSH やクラウドのログイン情報を既定で読まなく、accept edits で mv も確認
+• Codex CLI 0.175.0 — codex exec --cloud で Cloud の task をスクリプトから実行
+
+📱 <https://kmaehata.github.io/ai-news-pages/daily/2026-12-10.html|全文を開く>

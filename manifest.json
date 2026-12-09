@@ -1,6 +1,14 @@
 [
  {
   "kind": "daily",
+  "id": "2026-12-10",
+  "date": "2026-12-10",
+  "title": "AI デイリー — 2026-12-10",
+  "path": "daily/2026-12-10.html",
+  "lead": "Google が Gemini agent を全世界の企業向けに提供開始。管理者は Claude Opus 5.5・Sonnet 5.5 を選べ、OpenAI のモデルも来週 preview で入る。"
+ },
+ {
+  "kind": "daily",
   "id": "2026-12-09",
   "date": "2026-12-09",
   "title": "AI デイリー — 2026-12-09",
