@@ -1,6 +1,14 @@
 [
  {
   "kind": "daily",
+  "id": "2026-12-11",
+  "date": "2026-12-11",
+  "title": "AI デイリー — 2026-12-11",
+  "path": "daily/2026-12-11.html",
+  "lead": "Anthropic の、頼まれる前に動く agent「Claude Duet」が research preview を終え、待ち行列なしで使えるようになった。"
+ },
+ {
+  "kind": "daily",
   "id": "2026-12-10",
   "date": "2026-12-10",
   "title": "AI デイリー — 2026-12-10",

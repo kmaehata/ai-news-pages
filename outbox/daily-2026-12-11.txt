@@ -1,0 +1,14 @@
+*🤖 AI デイリー — 2026-12-11*
+
+• Anthropic の、頼まれる前に動く agent「Claude Duet」が research preview を終え、待ち行列なしで使えるようになった。
+• Claude Managed Agents の自作ツールにも auto の権限判定(beta)が入り、安全な呼び出しはサーバー側の判断で通せる。
+• Codex CLI 0.176.0 は、承認の依頼を自動レビューではなく既定で人に戻した。
+
+*■ OpenAI / Anthropic / Google*
+• Anthropic の Claude Duet が research preview を終了、Pro・Max・Ultra・Team で待ち行列なしに
+
+*■ 開発手法・ツール*
+• Claude Managed Agents の自作ツールで auto の権限判定が使えるように(beta)
+• Codex CLI 0.176.0 — 承認の依頼が既定で人に届くように、アーカイブしたチャットの検索・復元
+
+📱 <https://kmaehata.github.io/ai-news-pages/daily/2026-12-11.html|全文を開く>
