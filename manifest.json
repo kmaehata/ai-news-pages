@@ -1,6 +1,14 @@
 [
  {
   "kind": "daily",
+  "id": "2026-12-12",
+  "date": "2026-12-12",
+  "title": "AI デイリー — 2026-12-12",
+  "path": "daily/2026-12-12.html",
+  "lead": "OpenAI が新しい旗艦モデル GPT-6.3 Astra を公開。ChatGPT と Codex の有料プランで順次提供、API でも GPT-6.2 Astra と同じ価格で使える。"
+ },
+ {
+  "kind": "daily",
   "id": "2026-12-11",
   "date": "2026-12-11",
   "title": "AI デイリー — 2026-12-11",

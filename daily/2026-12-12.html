@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="light dark">
+<title>AI デイリー — 2026-12-12</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--text:#1d2129;--sub:#5b6370;--line:#e3e6ea;--accent:#2f6fed;--op-bg:#fff7e6;--op-line:#f0b429;--lead-bg:#eef3ff}
+@media (prefers-color-scheme:dark){:root{--bg:#111316;--card:#1b1e23;--text:#e8eaed;--sub:#9aa3ae;--line:#2c3036;--accent:#7aa5ff;--op-bg:#2a2414;--op-line:#c9962a;--lead-bg:#1a2233}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;font-size:16px;line-height:1.75;-webkit-text-size-adjust:100%}
+.wrap{max-width:720px;margin:0 auto;padding:16px 16px 48px}
+header{padding:8px 0 12px}
+.kind{font-size:13px;color:var(--sub);letter-spacing:.04em}
+h1{font-size:22px;line-height:1.4;margin:4px 0 0}
+.lead{background:var(--lead-bg);border-radius:14px;padding:14px 16px;margin:12px 0 8px}
+.lead ul{margin:0;padding-left:1.2em}
+.lead li{margin:2px 0}
+nav{display:flex;gap:8px;overflow-x:auto;padding:8px 0 4px;margin:0 -16px;padding-left:16px;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:none;font-size:13px;color:var(--accent);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 12px;text-decoration:none;white-space:nowrap}
+section{margin-top:28px;scroll-margin-top:12px}
+h2{font-size:18px;margin:0 0 10px;padding-left:10px;border-left:4px solid var(--accent);line-height:1.4}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0}
+.card .tag{display:inline-block;font-size:12px;color:var(--sub);margin-bottom:2px}
+.card h3{font-size:16px;line-height:1.5;margin:0 0 6px}
+.card h3 a{color:var(--text);text-decoration:none}
+.card p{margin:0;color:var(--text)}
+.card .src{display:inline-block;margin-top:8px;font-size:13px;color:var(--accent);text-decoration:none;word-break:break-all}
+.opinion{background:var(--op-bg);border-left:4px solid var(--op-line);border-radius:10px;padding:12px 14px;margin:12px 0}
+.opinion b{display:block;font-size:13px;margin-bottom:4px}
+.conf{font-size:12px;color:var(--sub);margin-top:6px}
+.review{background:var(--card);border:1px dashed var(--line);border-radius:14px;padding:12px 16px}
+.notes{font-size:13px;color:var(--sub);margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
+.list a{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin:10px 0;color:var(--text);text-decoration:none}
+.list .d{font-size:12px;color:var(--sub)}
+.list .t{font-weight:600}
+.list .l{font-size:14px;color:var(--sub);margin-top:2px}
+footer{margin-top:32px;font-size:13px}
+footer a{color:var(--accent)}
+</style></head>
+<body><div class="wrap"><header><div class="kind">🤖 AI・フリーランス デイリー</div><h1>AI デイリー — 2026-12-12</h1></header><div class="lead"><ul><li>OpenAI が新しい旗艦モデル GPT-6.3 Astra を公開。ChatGPT と Codex の有料プランで順次提供、API でも GPT-6.2 Astra と同じ価格で使える。</li><li>Codex と Responses API には、1つの依頼に最大で丸1日かける persistent mode が入った。</li><li>Google は文字起こしモデル Gemini Transcribe 1 を出し、前の版より約 37.5% 安くした。</li></ul></div><nav><a href="#s0">OpenAI / Anthropic / Google</a><a href="#s1">開発手法・ツール</a><a href="#s2">IT フリーランス市場</a></nav><section id="s0"><h2>OpenAI / Anthropic / Google</h2><div class="card"><h3><a href="https://openai.com/index/introducing-gpt-6-3-astra/">OpenAI が GPT-6.3 Astra を公開、音声・動画をそのまま理解し、Codex に最大1日かけて取り組む persistent mode</a></h3><p>12/11 発表。coding、visual design、仕事の作業向けの新しい旗艦モデル。音声と動画を初めてそのまま入力として理解する。ChatGPT Work と Codex で Plus・Pro・Business・Enterprise・Edu に順次提供。Plus・Pro・Business では GPT-6.2 Astra の約3倍使える。<br>API では gpt-6.3-astra として、GPT-6.2 Astra と同じ標準価格で提供する。OpenAI は「これまでで最も速い最上位モデル」としており、API の処理速度は standard と fast の両方で 25% 上がった。<br>Codex と Responses API の persistent mode は、1つの依頼に max effort よりも長く時間をかける。24時間の枠では、数学の研究課題の正答率が 67.3% から 78.5% に上がった。OpenAI の比較表では Vals Index v2.3 で 71.7% と、Claude Opus 5.5・Fable 5.2・Gemini 4 Neon を上回った。<br>Preparedness Framework の評価は GPT-6.2 Astra と同じで、cybersecurity は Critical、生物・化学と AI の自己改良は High。前の版は評判が良くなかったため、それを受けた更新と報じられている。</p><a class="src" href="https://openai.com/index/introducing-gpt-6-3-astra/">ソースを開く ↗</a></div><div class="card"><h3><a href="https://x.com/GoogleDeepMind/status/2131074195765227562">Google が文字起こしモデル Gemini Transcribe 1・Transcribe Live 1 を公開、前の版より約 37.5% 安く</a></h3><p>12/10 発表。voice agent や長い録音向けの speech-to-text モデル。バッチ用の Transcribe 1 は 93 言語に対応し、1回の依頼で最長8時間の音声を扱える。単語ごとのタイムスタンプが付き、最大 1,000 語の専門用語を登録できる。8kHz の電話音声にも対応する。<br>Gemini API の価格は、音声入力が 100万 token あたり $1.25、出力が $7.50 で、1時間あたりおよそ $0.19。Gemini 3.5 Transcribe より約 37.5% 安い(価格は報道ベース)。ストリーミング用の Transcribe Live 1 は 88 言語に対応し、入力 $2.50・出力 $15.00。Gemini API と Google AI Studio で今日から使え、企業向けの Gemini では一般提供。</p><a class="src" href="https://x.com/GoogleDeepMind/status/2131074195765227562">ソースを開く ↗</a></div><div class="card"><h3><a href="https://claude.com/changelog/dispatch-is-now-retired">Claude Cowork の Dispatch が提供終了、cloud で動く Cowork に置き換え</a></h3><p>12/11 告知。Claude Cowork が cloud で動くようになり、web・desktop・mobile から task を始めて確かめられるようになったため、Dispatch を終了した。Dispatch でメッセージは送れなくなり、Dispatch で作った予定 task も手元の PC では動かなくなる。<br>代わりは cloud の Cowork か Projects(beta)。Dispatch の memory、チャット、task 一覧は自動では移らない。告知から少なくとも30日は、Settings &gt; Desktop app からダウンロードできる。Pro・Max・Ultra では個人用の project にもコピーできる。</p><a class="src" href="https://claude.com/changelog/dispatch-is-now-retired">ソースを開く ↗</a></div></section><section id="s1"><h2>開発手法・ツール</h2><div class="card"><h3><a href="https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md">Claude Code v2.1.345・v2.1.346 — 止めた workflow の再開、auto mode が hook のスクリプトの編集も確認、mcp get が秘密情報を隠す</a></h3><p>12/10・12/11 公開。v2.1.345 では、失敗した workflow や止めた workflow を /workflows で p を押して再開できるようになった。終わっていた agent はもう一度は動かない。safeguards が暗号解析と判断したメッセージでは、モデルが自動で切り替わる(Fable 5.2 は 5.1 に、Opus 5.5 は Opus 5 に)。/login には Vertex AI の Workforce Identity と Foundry の Microsoft Entra ID も加わった。<br>v2.1.346 では、PreToolUse・PermissionRequest の hook が実行するスクリプトを Claude が編集すると、auto mode がそれも確認するようになった。claude mcp get は Authorization などの秘密の値を [REDACTED] で隠す。OpenTelemetry の span には error.type などが付き、失敗した turn の状態が error になるので、それを数えている dashboard や alert は見直しが必要。</p><a class="src" href="https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md">ソースを開く ↗</a></div></section><section id="s2"><h2>IT フリーランス市場</h2><div class="card"><span class=tag>🇯🇵 国内</span><h3><a href="https://prtimes.jp/main/html/rd/p/000001017.000010591.html">レバテック「ITフリーランス白書2026」: 約4割が「AI疲れ」、正社員に戻りたい人は1割未満</a></h3><p>12/11 発表。ITフリーランス 541人を対象にした調査。AI を使うことで疲れを「非常に感じる」が 13.7%、「やや感じる」が 22.7% で、合わせて約4割。理由で多かったのは、AI への指示文を作る手間(44.2%)と、出力を確かめて直す時間(43.7%)。<br>将来に不安が「ある」は 68.8% で、いちばん多い理由は収入の不安定さ(57.0%)。それでも、正社員から転身した人のうち正社員に戻りたい人は 9.0%(強く 1.1%、やや 7.9%)にとどまり、約6割は戻りたくないと答えた。</p><a class="src" href="https://prtimes.jp/main/html/rd/p/000001017.000010591.html">ソースを開く ↗</a></div></section><div class="notes">確認した主な情報源: claude.com/changelog(12/10〜12/11)、Claude Code の CHANGELOG(raw.githubusercontent.com)、npm の @anthropic-ai/claude-code・@openai/codex の公開日時、WebSearch による OpenAI(公式ページ・X)・Google・その他各社・IT フリーランス市場(国内・海外)の調査。この環境からは openai.com、blog.google、developers.openai.com、cnbc.com、prtimes.jp などに接続できず、内容は検索結果の抜粋と公式 X の投稿で確かめた。Codex の GitHub リリースページも読めなかった。見送り: Codex CLI 0.177.x(npm には 12/11 に公開されたが、リリースノートを確かめられない)、Claude の status page の稼働率を成功したリクエストで測る変更・artifact の招待の受け方・project tags の Admin API(影響範囲が限られる)、Moonshot の Kimi Flash(報道のみで公式発表なし)、Meta の Muse Ember 1.1(発表日がはっきりしない)。その他のモデル発表と海外のフリーランス市場は、対象期間内に一次情報で確かめられる新しい発表が見つからなかった。</div><footer><a href="../index.html">← これまでの一覧</a></footer></div></body></html>

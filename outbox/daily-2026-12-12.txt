@@ -1,0 +1,18 @@
+*🤖 AI デイリー — 2026-12-12*
+
+• OpenAI が新しい旗艦モデル GPT-6.3 Astra を公開。ChatGPT と Codex の有料プランで順次提供、API でも GPT-6.2 Astra と同じ価格で使える。
+• Codex と Responses API には、1つの依頼に最大で丸1日かける persistent mode が入った。
+• Google は文字起こしモデル Gemini Transcribe 1 を出し、前の版より約 37.5% 安くした。
+
+*■ OpenAI / Anthropic / Google*
+• OpenAI が GPT-6.3 Astra を公開、音声・動画をそのまま理解し、Codex に最大1日かけて取り組む persistent mode
+• Google が文字起こしモデル Gemini Transcribe 1・Transcribe Live 1 を公開、前の版より約 37.5% 安く
+• Claude Cowork の Dispatch が提供終了、cloud で動く Cowork に置き換え
+
+*■ 開発手法・ツール*
+• Claude Code v2.1.345・v2.1.346 — 止めた workflow の再開、auto mode が hook のスクリプトの編集も確認、mcp get が秘密情報を隠す
+
+*■ IT フリーランス市場*
+• 🇯🇵 レバテック「ITフリーランス白書2026」: 約4割が「AI疲れ」、正社員に戻りたい人は1割未満
+
+📱 <https://kmaehata.github.io/ai-news-pages/daily/2026-12-12.html|全文を開く>
