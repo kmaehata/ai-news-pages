@@ -1,0 +1,10 @@
+*🤖 AI デイリー — 2026-12-13*
+
+• ChatGPT の Advanced Voice と Standard Voice が 12/11 で終了し、音声は GPT-Live に一本化された。
+• 旧モードを選んでいた人は自動で Live に切り替わる。live video と画面共有は当面 Advanced Voice のまま。
+• それ以外の欄は、対象期間内に一次情報で確かめられる新しい発表が無かった。
+
+*■ OpenAI / Anthropic / Google*
+• ChatGPT の Advanced Voice・Standard Voice が終了、音声は GPT-Live が既定に
+
+📱 <https://kmaehata.github.io/ai-news-pages/daily/2026-12-13.html|全文を開く>

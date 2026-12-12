@@ -1,6 +1,14 @@
 [
  {
   "kind": "daily",
+  "id": "2026-12-13",
+  "date": "2026-12-13",
+  "title": "AI デイリー — 2026-12-13",
+  "path": "daily/2026-12-13.html",
+  "lead": "ChatGPT の Advanced Voice と Standard Voice が 12/11 で終了し、音声は GPT-Live に一本化された。"
+ },
+ {
+  "kind": "daily",
   "id": "2026-12-12",
   "date": "2026-12-12",
   "title": "AI デイリー — 2026-12-12",
