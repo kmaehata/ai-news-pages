@@ -1,0 +1,21 @@
+*🤖 AI デイリー — 2026-12-15*
+
+• ChatGPT の Chat と Work が1つになり、ChatGPT と Codex が同じ利用枠を使う形が Plus・Business にも広がる。
+• Claude Enterprise に、チャットごとにモデルと effort を自動で選ぶ Auto(beta)が入った。
+• DeepSeek は V4.1-Flash-1214 を open weight で公開し、ツールの並列呼び出しと computer use に対応した。
+
+*■ OpenAI / Anthropic / Google*
+• ChatGPT の Chat と Work が1つに、Plus・Pro・Business で ChatGPT と Codex が同じ利用枠に
+• Claude Enterprise に model router「Auto」(beta)、チャットごとにモデルと effort を自動で選ぶ
+
+*■ その他のモデル発表*
+• DeepSeek が V4.1-Flash-1214 を open weight で公開、ツールの並列呼び出しと computer use に対応(報道ベース)
+
+*■ 開発手法・ツール*
+• Claude Code v2.1.347 — /eval-builder で /code-review を過去の PR で試す、home や system フォルダへの rm を阻止
+• Claude の Plugins API が一般提供、Enterprise の plugin を自社の release pipeline から配布
+
+*■ IT フリーランス市場*
+• 🇯🇵 フリーランスボード 12月の市場動向: 案件の月額平均単価は 75.6万円、多くの言語で前月より下落
+
+📱 <https://kmaehata.github.io/ai-news-pages/daily/2026-12-15.html|全文を開く>

@@ -1,5 +1,13 @@
 [
  {
+  "kind": "daily",
+  "id": "2026-12-15",
+  "date": "2026-12-15",
+  "title": "AI デイリー — 2026-12-15",
+  "path": "daily/2026-12-15.html",
+  "lead": "ChatGPT の Chat と Work が1つになり、ChatGPT と Codex が同じ利用枠を使う形が Plus・Business にも広がる。"
+ },
+ {
   "kind": "weekly",
   "id": "2026-W51",
   "date": "2026-12-14",
