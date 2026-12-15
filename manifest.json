@@ -1,6 +1,14 @@
 [
  {
   "kind": "daily",
+  "id": "2026-12-16",
+  "date": "2026-12-16",
+  "title": "AI デイリー — 2026-12-16",
+  "path": "daily/2026-12-16.html",
+  "lead": "OpenAI が Mac の ChatGPT で声で PC を操作する Skydive を公開、既存の computer use より最大 26 倍速いとする。"
+ },
+ {
+  "kind": "daily",
   "id": "2026-12-15",
   "date": "2026-12-15",
   "title": "AI デイリー — 2026-12-15",

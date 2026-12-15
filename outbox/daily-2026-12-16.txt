@@ -1,0 +1,16 @@
+*🤖 AI デイリー — 2026-12-16*
+
+• OpenAI が Mac の ChatGPT で声で PC を操作する Skydive を公開、既存の computer use より最大 26 倍速いとする。
+• Google は Gemini アプリに常に続く1本のチャット「Gemini agent」を無料で公開、朝の要約や代理の購入・電話まで担う。
+• Claude Code は MCP サーバーからのイベントに反応できるように(beta)、Desktop の SSH セッションも一般提供に。
+
+*■ OpenAI / Anthropic / Google*
+• OpenAI が Skydive を公開、Mac の ChatGPT を声や文字で指示して PC を高速に操作
+• Google が Gemini アプリに「Gemini agent」を公開、米国など4か国で無料(報道ベース)
+
+*■ 開発手法・ツール*
+• Claude Code で MCP events が beta に、MCP サーバーからのイベントに Claude が反応
+• Claude Desktop の SSH セッションが一般提供に、自分で管理するリモートの機械で Claude Code を実行
+• Claude Platform: Terraform provider に破壊的変更、limited sandbox からの API 呼び出しの拒否を段階的に拡大
+
+📱 <https://kmaehata.github.io/ai-news-pages/daily/2026-12-16.html|全文を開く>
