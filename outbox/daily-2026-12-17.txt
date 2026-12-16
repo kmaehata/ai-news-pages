@@ -1,0 +1,18 @@
+*🤖 AI デイリー — 2026-12-17*
+
+• Google がサイバー防御専用の Gemini Titanium を審査済みの組織だけに提供、外部の試験で48時間に100件超の zero-day を見つけたとする。
+• Google は同時に話して聞いて見る full-duplex の Gemini Live Duplex 1 と、選択肢に点数を付ける Gemini Decision 2 も公開。
+• Anthropic は「Sign in with Claude」を beta で公開、Claude API の Rust SDK と MCP tunnels(Enterprise)も出た。
+
+*■ OpenAI / Anthropic / Google*
+• Google がサイバー防御専用モデル Gemini Titanium を公開、審査済みの組織に限定(報道ベース)
+• Google が Gemini Live 1 と full-duplex の Gemini Live Duplex 1 を公開
+• Google DeepMind が Gemini Decision 2 を公開、文章を書かずに選択肢へ確率の点数を返す(報道ベース)
+• Anthropic が「Sign in with Claude」を beta で公開、Claude のアカウントで plugin・アプリにログイン
+
+*■ 開発手法・ツール*
+• Claude API の Rust SDK が public beta に、API の OpenTelemetry 出力は一般提供
+• Claude Enterprise で MCP tunnels が一般提供に、社内ネットワークの MCP サーバーへ受信ポートを開けずに接続
+• Claude Code v2.1.349 — Claude API のドキュメントを引く組み込み plugin、Web 検索のモデルを選ぶ設定
+
+📱 <https://kmaehata.github.io/ai-news-pages/daily/2026-12-17.html|全文を開く>

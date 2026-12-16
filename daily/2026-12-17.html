@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="light dark">
+<title>AI デイリー — 2026-12-17</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--text:#1d2129;--sub:#5b6370;--line:#e3e6ea;--accent:#2f6fed;--op-bg:#fff7e6;--op-line:#f0b429;--lead-bg:#eef3ff}
+@media (prefers-color-scheme:dark){:root{--bg:#111316;--card:#1b1e23;--text:#e8eaed;--sub:#9aa3ae;--line:#2c3036;--accent:#7aa5ff;--op-bg:#2a2414;--op-line:#c9962a;--lead-bg:#1a2233}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;font-size:16px;line-height:1.75;-webkit-text-size-adjust:100%}
+.wrap{max-width:720px;margin:0 auto;padding:16px 16px 48px}
+header{padding:8px 0 12px}
+.kind{font-size:13px;color:var(--sub);letter-spacing:.04em}
+h1{font-size:22px;line-height:1.4;margin:4px 0 0}
+.lead{background:var(--lead-bg);border-radius:14px;padding:14px 16px;margin:12px 0 8px}
+.lead ul{margin:0;padding-left:1.2em}
+.lead li{margin:2px 0}
+nav{display:flex;gap:8px;overflow-x:auto;padding:8px 0 4px;margin:0 -16px;padding-left:16px;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:none;font-size:13px;color:var(--accent);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 12px;text-decoration:none;white-space:nowrap}
+section{margin-top:28px;scroll-margin-top:12px}
+h2{font-size:18px;margin:0 0 10px;padding-left:10px;border-left:4px solid var(--accent);line-height:1.4}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0}
+.card .tag{display:inline-block;font-size:12px;color:var(--sub);margin-bottom:2px}
+.card h3{font-size:16px;line-height:1.5;margin:0 0 6px}
+.card h3 a{color:var(--text);text-decoration:none}
+.card p{margin:0;color:var(--text)}
+.card .src{display:inline-block;margin-top:8px;font-size:13px;color:var(--accent);text-decoration:none;word-break:break-all}
+.opinion{background:var(--op-bg);border-left:4px solid var(--op-line);border-radius:10px;padding:12px 14px;margin:12px 0}
+.opinion b{display:block;font-size:13px;margin-bottom:4px}
+.conf{font-size:12px;color:var(--sub);margin-top:6px}
+.review{background:var(--card);border:1px dashed var(--line);border-radius:14px;padding:12px 16px}
+.notes{font-size:13px;color:var(--sub);margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
+.list a{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin:10px 0;color:var(--text);text-decoration:none}
+.list .d{font-size:12px;color:var(--sub)}
+.list .t{font-weight:600}
+.list .l{font-size:14px;color:var(--sub);margin-top:2px}
+footer{margin-top:32px;font-size:13px}
+footer a{color:var(--accent)}
+</style></head>
+<body><div class="wrap"><header><div class="kind">🤖 AI・フリーランス デイリー</div><h1>AI デイリー — 2026-12-17</h1></header><div class="lead"><ul><li>Google がサイバー防御専用の Gemini Titanium を審査済みの組織だけに提供、外部の試験で48時間に100件超の zero-day を見つけたとする。</li><li>Google は同時に話して聞いて見る full-duplex の Gemini Live Duplex 1 と、選択肢に点数を付ける Gemini Decision 2 も公開。</li><li>Anthropic は「Sign in with Claude」を beta で公開、Claude API の Rust SDK と MCP tunnels(Enterprise)も出た。</li></ul></div><nav><a href="#s0">OpenAI / Anthropic / Google</a><a href="#s1">開発手法・ツール</a></nav><section id="s0"><h2>OpenAI / Anthropic / Google</h2><div class="card"><h3><a href="https://9to5google.com/2026/12/16/gemini-titanium/">Google がサイバー防御専用モデル Gemini Titanium を公開、審査済みの組織に限定(報道ベース)</a></h3><p>12/16(米国時間)に発表。一般向けの Gemini には入れず、審査を通った防御側の組織だけが新しい Fairwind Beacon の枠で使える(報道では入力 $6・出力 $30 / 100万 token)。外部の研究者5組が48時間で重要なシステムの zero-day を100件超見つけ、Google 自身の Chrome の試験でも未知の脆弱性140件を見つけたとする。SEC-bench Pro 92.2%、ExploitBench PLUS 63.5% は Google 自身の数字で、外部の検証はまだ無い。</p><a class="src" href="https://9to5google.com/2026/12/16/gemini-titanium/">ソースを開く ↗</a></div><div class="card"><h3><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/">Google が Gemini Live 1 と full-duplex の Gemini Live Duplex 1 を公開</a></h3><p>12/16 に公開。Duplex 1 は Google 初の full-duplex モデルで、音声と動画を受け取りながら同時に話せ、相手の誤りに気づくと途中で割り込める。Artificial Analysis の Speech-to-Speech Index で Duplex 1 が1位、Live 1 が3位と Google は説明している。どちらも Google AI Studio と Live Interactions API で使え、Live 1 は Gemini アプリにも順次入る。Duplex 1 は v1beta の実験的な扱い(詳細は報道ベース)。12/2 の Gemini 4 Live から2週間での更新。</p><a class="src" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/">ソースを開く ↗</a></div><div class="card"><h3><a href="https://letsdatascience.com/news/google-deepmind-releases-gemini-decision-2-decision-model-85d311d2">Google DeepMind が Gemini Decision 2 を公開、文章を書かずに選択肢へ確率の点数を返す(報道ベース)</a></h3><p>12/15(米国時間)に公開。あらかじめ決めた問いに対して確率の点数だけを返す判定専用のモデルで、agent の routing、分類、ツールの選択、品質の確認に向ける。1問あたり平均約 123ms(前の版は 211ms)、入力 $0.10 / 100万 token で出力は無料。テキスト・画像・音声・動画・PDF を受け付ける。Google AI Studio の Gemini Decisions API(gemini-decision-2)で使える。Artificial Analysis Decision Index で首位タイの 79 とするが Google 自身の数字。</p><a class="src" href="https://letsdatascience.com/news/google-deepmind-releases-gemini-decision-2-decision-model-85d311d2">ソースを開く ↗</a></div><div class="card"><h3><a href="https://claude.com/changelog/sign-in-with-claude-is-now-available">Anthropic が「Sign in with Claude」を beta で公開、Claude のアカウントで plugin・アプリにログイン</a></h3><p>12/16 に公開。Free・Pro・Max・Ultra・Team の利用者が、対応する plugin やアプリ、Web サイトに Claude のアカウントで登録・ログインできる。対象はログインだけで、アプリ側に Claude の利用枠は渡らない。開発者は Claude Console で申請なしにアプリを作り、テスト用ユーザー10人まで試してから審査に出せる。</p><a class="src" href="https://claude.com/changelog/sign-in-with-claude-is-now-available">ソースを開く ↗</a></div></section><section id="s1"><h2>開発手法・ツール</h2><div class="card"><h3><a href="https://platform.claude.com/docs/en/release-notes/overview">Claude API の Rust SDK が public beta に、API の OpenTelemetry 出力は一般提供</a></h3><p>12/16 のリリースノート。公式の Rust SDK を crates.io で公開(cargo add anthropic)。型付きの request・response、streaming、structured outputs、再試行、OpenTelemetry tracing に対応し、Bedrock・Google Cloud・Microsoft Foundry でも使える。1.0 までは minor 版でも破壊的変更がありうる。あわせて OpenTelemetry の出力が beta を終え、telemetry destinations API に beta header が不要になった。advisor tool や Managed Agents の compaction も trace に入るようになった。</p><a class="src" href="https://platform.claude.com/docs/en/release-notes/overview">ソースを開く ↗</a></div><div class="card"><h3><a href="https://claude.com/changelog/mcp-tunnels-is-generally-available">Claude Enterprise で MCP tunnels が一般提供に、社内ネットワークの MCP サーバーへ受信ポートを開けずに接続</a></h3><p>12/16 に一般提供。社内のインフラ担当が tunnel のソフトをネットワークの内側で動かし、メンバーはその MCP サーバーを custom connector として追加する。firewall の受信ポートを開けずに済む。利用は Anthropic の担当窓口に申し込む。HIPAA 対応の組織では使えず、research preview の tunnel は自動では移行されない。</p><a class="src" href="https://claude.com/changelog/mcp-tunnels-is-generally-available">ソースを開く ↗</a></div><div class="card"><h3><a href="https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md">Claude Code v2.1.349 — Claude API のドキュメントを引く組み込み plugin、Web 検索のモデルを選ぶ設定</a></h3><p>12/16 公開。Pro・Max・Ultra の対話セッションに、作業中に Claude API のドキュメントを検索する組み込み plugin「Claude Platform」を追加(/plugin で切れる)。CLAUDE_CODE_WEB_SEARCH_MODEL で Web 検索と要約に使うモデルを選べるように。強制終了や crash のあと再開したセッションで、コマンドや編集を二重に実行することがある不具合も直した。</p><a class="src" href="https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md">ソースを開く ↗</a></div></section><div class="notes">確認した主な情報源: claude.com/changelog(12/15〜12/16)、Claude Platform のリリースノート(12/15〜12/16)、Claude Code の CHANGELOG と npm の公開日時(v2.1.349 は 12/16 15:17 UTC、v2.1.350 は不具合修正のみ)、npm の @openai/codex(0.180.0 は alpha のみ)と @google/gemini-cli、WebSearch による各社・その他のモデル・開発ツール・IT フリーランス市場(国内・海外)の調査。この環境からは blog.google、9to5google.com、prtimes.jp、releasebot.io などに接続できず、Google の3件は検索結果の抜粋で確かめた。見送り: OpenAI の RSI チームを Research Intelligence に改名(12/14 の投稿で対象期間外)、Dots のメール機能(12/10 に掲載済み)、Claude for PowerPoint・Word の更新や Microsoft 365 の security center(小さな機能追加)。その他のモデル発表は、対象期間内に新しいものが見つからなかった。IT フリーランス市場は、12/15 発表のフリーランスエンジニア管理担当者1,001名の調査(約半数が進捗・品質の透明性を重視)が見つかったが、本文を開けず発表元と数字を確かめられなかったため見送った。海外は直近72時間に新しい調査が見つからなかった。</div><footer><a href="../index.html">← これまでの一覧</a></footer></div></body></html>
