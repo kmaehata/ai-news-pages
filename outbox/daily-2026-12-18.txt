@@ -1,0 +1,18 @@
+*🤖 AI デイリー — 2026-12-18*
+
+• Anthropic が Claude Conjectures を公開。Claude の agent が見つけた分子生物学の仮説、数百件のカタログで、実験で確かめる研究室に最大 $100M の助成金を出す。
+• Claude Desktop には、ほかのアプリでも口述した文字を入力できる quick write(beta)が入った。
+• Mistral が NVIDIA と作った open weight の Mistral 5 Nano・Flash を preview で公開。Claude Code v2.1.352 では、/code-review --stack で stack した branch をまとめてレビューできる。
+
+*■ OpenAI / Anthropic / Google*
+• Anthropic が Claude Conjectures を公開、AI が見つけた生物学の仮説を検証する研究室に最大 $100M
+• Claude Desktop に quick write(beta)、ほかのアプリでも声で入力
+• Anthropic と Arm が Model Hardware Standard を拡張、AI agent が実機を安全に動かす仕様を open source にする準備
+
+*■ その他のモデル発表*
+• Mistral が open weight の Mistral 5 Nano・Flash を preview で公開、NVIDIA と共同開発(報道ベース)
+
+*■ 開発手法・ツール*
+• Claude Code v2.1.352 — /code-review --stack、MCP ツールの引数ごとの許可ルール
+
+📱 <https://kmaehata.github.io/ai-news-pages/daily/2026-12-18.html|全文を開く>

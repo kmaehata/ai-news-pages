@@ -1,6 +1,14 @@
 [
  {
   "kind": "daily",
+  "id": "2026-12-18",
+  "date": "2026-12-18",
+  "title": "AI デイリー — 2026-12-18",
+  "path": "daily/2026-12-18.html",
+  "lead": "Anthropic が Claude Conjectures を公開。Claude の agent が見つけた分子生物学の仮説、数百件のカタログで、実験で確かめる研究室に最大 $100M の助成金を出す。"
+ },
+ {
+  "kind": "daily",
   "id": "2026-12-17",
   "date": "2026-12-17",
   "title": "AI デイリー — 2026-12-17",
