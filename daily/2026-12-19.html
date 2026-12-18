@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="light dark">
+<title>AI デイリー — 2026-12-19</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--text:#1d2129;--sub:#5b6370;--line:#e3e6ea;--accent:#2f6fed;--op-bg:#fff7e6;--op-line:#f0b429;--lead-bg:#eef3ff}
+@media (prefers-color-scheme:dark){:root{--bg:#111316;--card:#1b1e23;--text:#e8eaed;--sub:#9aa3ae;--line:#2c3036;--accent:#7aa5ff;--op-bg:#2a2414;--op-line:#c9962a;--lead-bg:#1a2233}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;font-size:16px;line-height:1.75;-webkit-text-size-adjust:100%}
+.wrap{max-width:720px;margin:0 auto;padding:16px 16px 48px}
+header{padding:8px 0 12px}
+.kind{font-size:13px;color:var(--sub);letter-spacing:.04em}
+h1{font-size:22px;line-height:1.4;margin:4px 0 0}
+.lead{background:var(--lead-bg);border-radius:14px;padding:14px 16px;margin:12px 0 8px}
+.lead ul{margin:0;padding-left:1.2em}
+.lead li{margin:2px 0}
+nav{display:flex;gap:8px;overflow-x:auto;padding:8px 0 4px;margin:0 -16px;padding-left:16px;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:none;font-size:13px;color:var(--accent);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 12px;text-decoration:none;white-space:nowrap}
+section{margin-top:28px;scroll-margin-top:12px}
+h2{font-size:18px;margin:0 0 10px;padding-left:10px;border-left:4px solid var(--accent);line-height:1.4}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0}
+.card .tag{display:inline-block;font-size:12px;color:var(--sub);margin-bottom:2px}
+.card h3{font-size:16px;line-height:1.5;margin:0 0 6px}
+.card h3 a{color:var(--text);text-decoration:none}
+.card p{margin:0;color:var(--text)}
+.card .src{display:inline-block;margin-top:8px;font-size:13px;color:var(--accent);text-decoration:none;word-break:break-all}
+.opinion{background:var(--op-bg);border-left:4px solid var(--op-line);border-radius:10px;padding:12px 14px;margin:12px 0}
+.opinion b{display:block;font-size:13px;margin-bottom:4px}
+.conf{font-size:12px;color:var(--sub);margin-top:6px}
+.review{background:var(--card);border:1px dashed var(--line);border-radius:14px;padding:12px 16px}
+.notes{font-size:13px;color:var(--sub);margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
+.list a{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin:10px 0;color:var(--text);text-decoration:none}
+.list .d{font-size:12px;color:var(--sub)}
+.list .t{font-weight:600}
+.list .l{font-size:14px;color:var(--sub);margin-top:2px}
+footer{margin-top:32px;font-size:13px}
+footer a{color:var(--accent)}
+</style></head>
+<body><div class="wrap"><header><div class="kind">🤖 AI・フリーランス デイリー</div><h1>AI デイリー — 2026-12-19</h1></header><div class="lead"><ul><li>Google が Gemini Hydrogen の後継 Gemini Helium を公開、同じ価格帯で出力トークン 40% 減・coding の費用を最大 30% 減と説明(報道ベース)。</li><li>Claude の auto mode は 2027/2/16 からサーバー側の安全チェックが必須に。Claude Code 2.1.345 以上への更新と、gateway・CI・self-hosted runner の確認が必要。</li><li>Claude API の TLS 証明書が P-384 鍵に変わる。TLS 1.2 で P-384 非対応のクライアントや証明書の pin は要確認。</li></ul></div><nav><a href="#s0">OpenAI / Anthropic / Google</a><a href="#s1">開発手法・ツール</a></nav><section id="s0"><h2>OpenAI / Anthropic / Google</h2><div class="card"><h3><a href="https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html">Google が Gemini Helium を公開、1か月前の Hydrogen を置き換え(報道ベース)</a></h3><p>12/18 に Gemini API・AI Studio・Antigravity・Gemini アプリなどで全世界に提供開始。API 価格は入力 $1.50・出力 $7.50(100万トークンあたり)、context は 100万トークン、Flex・Batch は半額。既定の thinking で Hydrogen の最高点に並びつつ出力トークンは 40% 以上少なく、coding の費用は 20〜30% 減、処理は最大2倍速いと Google は説明。名前から世代番号「4」を外す命名変更も行った。公式ブログはこの環境から確認できず、報道で確かめた。</p><a class="src" href="https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html">ソースを開く ↗</a></div><div class="card"><h3><a href="https://claude.com/changelog/claude-sheets-is-generally-available">Claude Sheets・Claude Whiteboards・Claude Motion が一般提供に</a></h3><p>Claude が編集可能な表(予算・トラッカー・財務モデルなど)を作ってチームで共同編集できる Sheets、チームで Claude とブレストする共有ボードの Whiteboards が一般提供に。Team・Enterprise 向けにはグラフや図形を動かす Motion も一般提供になった。Claude Data の certified queries と live sharing も beta を終了。</p><a class="src" href="https://claude.com/changelog/claude-sheets-is-generally-available">ソースを開く ↗</a></div><div class="card"><h3><a href="https://claude.com/changelog/saved-logins-for-browser-tasks">Claude のブラウザ作業に、保存したログイン・PIN や API キーの安全な入力欄・認証コードの自動取得</a></h3><p>Claude の cloud ブラウザが、一度保存したログイン情報でサイトに自動でサインインできるように。PIN や API キーはチャットではなく安全なフォームで渡せるようになり、Team プランでは2段階認証のコードを Claude が探して、承認のうえ入力できる。agent に任せられるウェブ作業の範囲が広がる一方、秘密情報の受け渡しを会話の外に出す設計になっている。</p><a class="src" href="https://claude.com/changelog/saved-logins-for-browser-tasks">ソースを開く ↗</a></div></section><section id="s1"><h2>開発手法・ツール</h2><div class="card"><h3><a href="https://claude.com/changelog/auto-mode-changes-february-16">Claude の auto mode が 2027/2/16 からサーバー側の安全チェック必須に</a></h3><p>2/16 以降、クライアント側の安全チェックは使えなくなる。Claude Code は 2.1.345 以上、Claude Desktop は 19.9903.1 以上、Agent SDK は TypeScript 0.3.345・Python 0.2.192 以上、GitHub Actions は v1.0.298 以上が必要。LLM gateway は要求と応答をそのまま Claude に通す必要があり、self-hosted runner では CLAUDE_CODE_AUTO_MODE_SERVER=0 を外す。更新しないと CI などが明確なエラーなしに失敗することがある。</p><a class="src" href="https://claude.com/changelog/auto-mode-changes-february-16">ソースを開く ↗</a></div><div class="card"><h3><a href="https://claude.com/changelog/proxy-for-self-hosted-claude-code">Claude Code の self-hosted Agent Proxy が beta に、runner に社内サービスの認証情報を渡さない</a></h3><p>自社ネットワーク内で動く Linux のプロキシで、Claude Code のセッションからの要求を Anthropic のサーバーで確認し、許可された要求にだけ認証情報を付けて社内 API へ送る。セッション自体は秘密情報を持たない。対象は self-hosted runner を使う Team・Enterprise で、Claude Tag の設定が前提。ネットワーク側で経路を強制しないと直接接続できてしまう点に注意。</p><a class="src" href="https://claude.com/changelog/proxy-for-self-hosted-claude-code">ソースを開く ↗</a></div><div class="card"><h3><a href="https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md">Claude Code v2.1.353 — MCP サーバーの skill が一般提供、find -prune -delete の誤削除を修正</a></h3><p>MCP サーバーが提供する skill が一般提供に。claude -p の JSON 出力に background 作業で始まった過去ターンの回答 earlier_results を追加。Claude Opus 4.1 の提供終了警告(Bedrock は 2027/1/8)を追加。-prune と -delete を併用した find が除外したフォルダのファイルまで消す不具合を修正し、そうしたコマンドは拒否するようにした。</p><a class="src" href="https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md">ソースを開く ↗</a></div><div class="card"><h3><a href="https://platform.claude.com/docs/en/release-notes/overview">Claude API: TLS 証明書が P-384 鍵に変更、MCP connector がツールの返す画像を受け取れるように(beta)</a></h3><p>Claude API・Console・claude.ai の TLS 証明書が P-384 鍵に変わる。TLS 1.2 で P-384 に対応しないクライアントやプロキシは TLS 1.3 か P-384 を有効にする必要があり、証明書を pin している場合は確認が必要。将来は TLS 1.3 が必須になる。MCP connector では mcp-client-2026-11-21 の beta header で、ツールが返した画像を Claude が受け取れるようになった。</p><a class="src" href="https://platform.claude.com/docs/en/release-notes/overview">ソースを開く ↗</a></div></section><div class="notes">確認した主な情報源: anthropic.com/news(12/16〜12/17、新しい記事は無し)、claude.com/changelog(12/17〜12/18)、Claude Platform のリリースノート(12/16〜12/18)、Claude Code の CHANGELOG と npm の公開日時(v2.1.353 は 12/18 17:37 UTC)、npm の @openai/codex(0.179.0 は 12/17 23:07 UTC、TUI の小さな改善のみで見送り)と @google/gemini-cli(新版なし)、WebSearch で各社・その他のモデル・開発ツール・IT フリーランス市場(国内・海外)を調査。この環境からは blog.google、ai.google.dev、cnbc.com、9to5google.com、thenextweb.com、developers.openai.com などに接続できず、Gemini Helium は複数の報道(CNBC・9to5Google・The Next Web)の検索結果で確かめた。見送り: 4州による AI 企業の提訴(12/16 で対象期間外)、GitHub Copilot の MCP Apps(12/16 で対象期間外)、Meta の Muse Realtime Voice(二次情報のトラッカーのみ)、Mistral 5(12/18 に掲載済み)、Project tags の一般提供と Plugins の content scan 待ち(管理者向けの小さな変更)。OpenAI は対象期間内に大きな発表が見つからなかった。IT フリーランス市場は、直近72時間に国内・海外とも新しい調査が見つからなかった。</div><footer><a href="../index.html">← これまでの一覧</a></footer></div></body></html>

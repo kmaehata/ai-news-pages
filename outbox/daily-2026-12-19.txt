@@ -1,0 +1,18 @@
+*🤖 AI デイリー — 2026-12-19*
+
+• Google が Gemini Hydrogen の後継 Gemini Helium を公開、同じ価格帯で出力トークン 40% 減・coding の費用を最大 30% 減と説明(報道ベース)。
+• Claude の auto mode は 2027/2/16 からサーバー側の安全チェックが必須に。Claude Code 2.1.345 以上への更新と、gateway・CI・self-hosted runner の確認が必要。
+• Claude API の TLS 証明書が P-384 鍵に変わる。TLS 1.2 で P-384 非対応のクライアントや証明書の pin は要確認。
+
+*■ OpenAI / Anthropic / Google*
+• Google が Gemini Helium を公開、1か月前の Hydrogen を置き換え(報道ベース)
+• Claude Sheets・Claude Whiteboards・Claude Motion が一般提供に
+• Claude のブラウザ作業に、保存したログイン・PIN や API キーの安全な入力欄・認証コードの自動取得
+
+*■ 開発手法・ツール*
+• Claude の auto mode が 2027/2/16 からサーバー側の安全チェック必須に
+• Claude Code の self-hosted Agent Proxy が beta に、runner に社内サービスの認証情報を渡さない
+• Claude Code v2.1.353 — MCP サーバーの skill が一般提供、find -prune -delete の誤削除を修正
+• Claude API: TLS 証明書が P-384 鍵に変更、MCP connector がツールの返す画像を受け取れるように(beta)
+
+📱 <https://kmaehata.github.io/ai-news-pages/daily/2026-12-19.html|全文を開く>

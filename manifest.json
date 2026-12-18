@@ -1,6 +1,14 @@
 [
  {
   "kind": "daily",
+  "id": "2026-12-19",
+  "date": "2026-12-19",
+  "title": "AI デイリー — 2026-12-19",
+  "path": "daily/2026-12-19.html",
+  "lead": "Google が Gemini Hydrogen の後継 Gemini Helium を公開、同じ価格帯で出力トークン 40% 減・coding の費用を最大 30% 減と説明(報道ベース)。"
+ },
+ {
+  "kind": "daily",
   "id": "2026-12-18",
   "date": "2026-12-18",
   "title": "AI デイリー — 2026-12-18",
