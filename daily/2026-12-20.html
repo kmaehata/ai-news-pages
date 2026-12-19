@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="light dark">
+<title>AI デイリー — 2026-12-20</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--text:#1d2129;--sub:#5b6370;--line:#e3e6ea;--accent:#2f6fed;--op-bg:#fff7e6;--op-line:#f0b429;--lead-bg:#eef3ff}
+@media (prefers-color-scheme:dark){:root{--bg:#111316;--card:#1b1e23;--text:#e8eaed;--sub:#9aa3ae;--line:#2c3036;--accent:#7aa5ff;--op-bg:#2a2414;--op-line:#c9962a;--lead-bg:#1a2233}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;font-size:16px;line-height:1.75;-webkit-text-size-adjust:100%}
+.wrap{max-width:720px;margin:0 auto;padding:16px 16px 48px}
+header{padding:8px 0 12px}
+.kind{font-size:13px;color:var(--sub);letter-spacing:.04em}
+h1{font-size:22px;line-height:1.4;margin:4px 0 0}
+.lead{background:var(--lead-bg);border-radius:14px;padding:14px 16px;margin:12px 0 8px}
+.lead ul{margin:0;padding-left:1.2em}
+.lead li{margin:2px 0}
+nav{display:flex;gap:8px;overflow-x:auto;padding:8px 0 4px;margin:0 -16px;padding-left:16px;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:none;font-size:13px;color:var(--accent);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 12px;text-decoration:none;white-space:nowrap}
+section{margin-top:28px;scroll-margin-top:12px}
+h2{font-size:18px;margin:0 0 10px;padding-left:10px;border-left:4px solid var(--accent);line-height:1.4}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0}
+.card .tag{display:inline-block;font-size:12px;color:var(--sub);margin-bottom:2px}
+.card h3{font-size:16px;line-height:1.5;margin:0 0 6px}
+.card h3 a{color:var(--text);text-decoration:none}
+.card p{margin:0;color:var(--text)}
+.card .src{display:inline-block;margin-top:8px;font-size:13px;color:var(--accent);text-decoration:none;word-break:break-all}
+.opinion{background:var(--op-bg);border-left:4px solid var(--op-line);border-radius:10px;padding:12px 14px;margin:12px 0}
+.opinion b{display:block;font-size:13px;margin-bottom:4px}
+.conf{font-size:12px;color:var(--sub);margin-top:6px}
+.review{background:var(--card);border:1px dashed var(--line);border-radius:14px;padding:12px 16px}
+.notes{font-size:13px;color:var(--sub);margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
+.list a{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin:10px 0;color:var(--text);text-decoration:none}
+.list .d{font-size:12px;color:var(--sub)}
+.list .t{font-weight:600}
+.list .l{font-size:14px;color:var(--sub);margin-top:2px}
+footer{margin-top:32px;font-size:13px}
+footer a{color:var(--accent)}
+</style></head>
+<body><div class="wrap"><header><div class="kind">🤖 AI・フリーランス デイリー</div><h1>AI デイリー — 2026-12-20</h1></header><div class="lead"><ul><li>Anthropic が次の Opus から、LLM の事前学習・アーキテクチャ・scaling の研究を全ユーザーに対して既定で止めると発表しました。</li><li>止められた依頼はアプリでは前の Claude に自動で切り替わり、止めたことは利用者に見えるようにするとのことです。</li><li>OpenAI は GPT-Live-1.2 を公開し、ChatGPT の音声会話でカメラ映像や画面共有をそのまま見せられるようになりました(報道ベース)。</li></ul></div><section id="s0"><h2>OpenAI / Anthropic / Google</h2><div class="card"><h3><a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">Anthropic が AI 研究への safeguards を拡大、次の Opus は LLM の事前学習・アーキテクチャ・scaling の研究を止める</a></h3><p>次の Opus から、LLM の事前学習データ、tokenizer、モデルのアーキテクチャ、optimizer、scaling に関する研究の依頼を、規模を問わず止めます。誰からの依頼か見分けにくいため、全ユーザーに既定で適用されます。非 LLM の機械学習(推薦・不正検知など)や、多くの強化学習・kernel の作業は対象外です。<br>止められた作業は Anthropic のアプリでは前の Claude に自動で切り替わり(API は opt-in)、止めたことは利用者に見えます。Fable 5.2 以降の公開モデルでは、この分野の能力が Opus 5.5 を大きく超えないよう学習の方法も変えているとしています。LLM の学習に関わる正当な作業も止められることがあるので、該当する開発をしている人は要注意です。</p><a class="src" href="https://www.anthropic.com/news/expanding-safeguards-ai-research">ソースを開く ↗</a></div><div class="card"><h3><a href="https://www.macrumors.com/2026/12/18/chatgpt-voice-live-video/">OpenAI が GPT-Live-1.2 を公開、ChatGPT の音声会話でカメラ映像と画面共有を見ながら話せる(報道ベース)</a></h3><p>聞く・話す・見るを同時に行う full-duplex の音声モデルの新版です。iOS・Android の ChatGPT で、音声会話中にカメラを向けたり画面を共有したりして質問できます。Plus・Pro・Business・Enterprise では既定の音声モデルになり、Free・Go には軽量版の GPT-Live-1.2 Quip が使われます。<br>報道では、新しい声15種や API での提供、Codex・Dots の音声にも使われることが伝えられています。OpenAI の公式ページにはこの環境から接続できず、MacRumors・TechCrunch・TechRadar・The Decoder などの報道で確かめました。</p><a class="src" href="https://www.macrumors.com/2026/12/18/chatgpt-voice-live-video/">ソースを開く ↗</a></div></section><div class="notes">確認した主な情報源: anthropic.com/news(12/18 の「Expanding our safeguards on AI research」を本文で確認)、claude.com/changelog と Claude Platform のリリースノート(12/19〜12/20 の新しい記事は無し、12/18 分は前回までに掲載または見送り)、npm の @anthropic-ai/claude-code(2.1.353 以降なし)・@openai/codex(0.180.0 は alpha のみ)・@google/gemini-cli(新しい安定版なし)、WebSearch で各社・その他のモデル・開発ツール・IT フリーランス市場(国内・海外)を調査。この環境からは openai.com、help.openai.com、techcrunch.com、macrumors.com に接続できず、GPT-Live-1.2 は複数の報道の検索結果で確かめた。見送り: Thinking Machines の Inkling Interaction(12/17 米国時間の発表で対象期間外)、OpenAI の利用上限の一斉リセット(小さな運用対応)、GLM-5.4 の Amazon Bedrock 提供(提供先の追加のみ)、Claude の Personal Finance privacy mode と connectors でのファイル転送(12/18 の小さな変更、前回の確認範囲)。その他のモデル・開発手法・ツールは対象期間内に大きな発表が見つからなかった。IT フリーランス市場は、直近72時間に国内・海外とも新しい調査が見つからなかった(フリーランスボード 12月の単価は 12/15 に掲載済み)。</div><footer><a href="../index.html">← これまでの一覧</a></footer></div></body></html>

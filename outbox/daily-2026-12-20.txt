@@ -1,0 +1,11 @@
+*🤖 AI デイリー — 2026-12-20*
+
+• Anthropic が次の Opus から、LLM の事前学習・アーキテクチャ・scaling の研究を全ユーザーに対して既定で止めると発表しました。
+• 止められた依頼はアプリでは前の Claude に自動で切り替わり、止めたことは利用者に見えるようにするとのことです。
+• OpenAI は GPT-Live-1.2 を公開し、ChatGPT の音声会話でカメラ映像や画面共有をそのまま見せられるようになりました(報道ベース)。
+
+*■ OpenAI / Anthropic / Google*
+• Anthropic が AI 研究への safeguards を拡大、次の Opus は LLM の事前学習・アーキテクチャ・scaling の研究を止める
+• OpenAI が GPT-Live-1.2 を公開、ChatGPT の音声会話でカメラ映像と画面共有を見ながら話せる(報道ベース)
+
+📱 <https://kmaehata.github.io/ai-news-pages/daily/2026-12-20.html|全文を開く>
