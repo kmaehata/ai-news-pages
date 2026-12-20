@@ -1,0 +1,9 @@
+*🤖 AI デイリー — 2026-12-21*
+
+• 週末で大きな発表は少なく、今日は Claude の今週のまとめ(12/19)だけです。
+• 管理者向けに、個人の cloud 環境を止める設定や、plugin を社内で確認済みのものに置き換える pluginRedirects が入りました。
+
+*■ 開発手法・ツール*
+• Claude「Also shipped this week」(12/14〜18): 個人の cloud 環境を止める設定、pluginRedirects、/desktop など
+
+📱 <https://kmaehata.github.io/ai-news-pages/daily/2026-12-21.html|全文を開く>
