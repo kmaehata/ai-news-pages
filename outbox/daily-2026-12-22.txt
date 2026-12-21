@@ -1,0 +1,16 @@
+*🤖 AI デイリー — 2026-12-22*
+
+• Anthropic が Claude Opus 5.6 と Sonnet 5.6 を公開しました。価格は 5.5 と同じで、Sonnet 5.6 は Free プランの既定モデルになります。
+• API では structured outputs がスキーマ一致を保証しなくなり、Sonnet 5.6 は thinking を切れないなど、切り替え前に確認が必要な変更があります。
+• Claude Code v2.1.354 で Opus・Sonnet の既定が 5.6 に変わります(Enterprise は管理者が有効化するまで 5.5)。
+
+*■ OpenAI / Anthropic / Google*
+• Anthropic が Claude Opus 5.6 と Claude Sonnet 5.6 を公開、価格は 5.5 と同じ
+• Anthropic が Claude の constitution を v2 に更新、alignment の訓練方法と評価の技術報告2本も公開
+• Claude 3D Builds(beta): 説明や写真・CAD から 3D モデルを作り、STL・3MF・STEP で書き出し
+
+*■ 開発手法・ツール*
+• Claude API: 5.6 で structured outputs がスキーマ一致を保証しなくなる、Sonnet 5.6 は thinking が常時オン、Opus 5.6 は既定でデータ保持が必要
+• Claude Code v2.1.354 — Opus・Sonnet の既定が 5.6 に、effort は medium から、connector とのファイル送受信
+
+📱 <https://kmaehata.github.io/ai-news-pages/daily/2026-12-22.html|全文を開く>
