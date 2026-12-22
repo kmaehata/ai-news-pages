@@ -1,0 +1,18 @@
+*🤖 AI デイリー — 2026-12-23*
+
+• Anthropic が新しい最上位モデルを14日間「能力の研究に使わない」試行の結果を公表、能力研究への利用は約98%減った。
+• ChatGPT の Word・Excel・PowerPoint 用 add-in が、ほかの端末と同じチャット履歴を使えるようになった(報道ベース)。
+• Claude Code の experimental advisor は 2027/1/5 から既定でオフになる。
+
+*■ OpenAI / Anthropic / Google*
+• Anthropic が AI の自己改良に「速度制限」をかける試行の結果を公表、新モデルの能力研究への利用は約98%減
+• ChatGPT の Word・Excel・PowerPoint 用 add-in が、ほかの端末と同じチャット履歴を使えるように(報道ベース)
+
+*■ 開発手法・ツール*
+• Claude Code の experimental advisor が 2027/1/5 から既定でオフに
+• Claude の Projects 同士がメッセージを送り合えるように(beta)
+
+*■ IT フリーランス市場*
+• 🇯🇵 フリーランスボード 12月: フルスタックエンジニア案件は平均年収 980万円、リモート可が 81.4%
+
+📱 <https://kmaehata.github.io/ai-news-pages/daily/2026-12-23.html|全文を開く>
