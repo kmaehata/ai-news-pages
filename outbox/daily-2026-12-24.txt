@@ -1,0 +1,10 @@
+*🤖 AI デイリー — 2026-12-24*
+
+• Claude API に Resumable Messages(beta)、max_tokens やタイムアウトで止まった長い応答を、token を送り返して続きから再開できる。
+• Codex CLI 0.180.0 で、codex exec・codex review から effort などを指定できるようになり、時間のかかる MCP の task も最後まで追えるようになった。
+
+*■ 開発手法・ツール*
+• Claude API: Resumable Messages(beta) — 止まった長い応答を続きから再開
+• Codex CLI 0.180.0 — codex exec・review で effort を指定、時間のかかる MCP の task を最後まで追う
+
+📱 <https://kmaehata.github.io/ai-news-pages/daily/2026-12-24.html|全文を開く>

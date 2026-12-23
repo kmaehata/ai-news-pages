@@ -1,6 +1,14 @@
 [
  {
   "kind": "daily",
+  "id": "2026-12-24",
+  "date": "2026-12-24",
+  "title": "AI デイリー — 2026-12-24",
+  "path": "daily/2026-12-24.html",
+  "lead": "Claude API に Resumable Messages(beta)、max_tokens やタイムアウトで止まった長い応答を、token を送り返して続きから再開できる。"
+ },
+ {
+  "kind": "daily",
   "id": "2026-12-23",
   "date": "2026-12-23",
   "title": "AI デイリー — 2026-12-23",
