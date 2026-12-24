@@ -1,6 +1,14 @@
 [
  {
   "kind": "daily",
+  "id": "2026-12-25",
+  "date": "2026-12-25",
+  "title": "AI デイリー — 2026-12-25",
+  "path": "daily/2026-12-25.html",
+  "lead": "Zhipu が GLM-5.4(754B、Loop Transformer)の重みを Hugging Face で公開した(報道ベース)。"
+ },
+ {
+  "kind": "daily",
   "id": "2026-12-24",
   "date": "2026-12-24",
   "title": "AI デイリー — 2026-12-24",

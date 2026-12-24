@@ -1,0 +1,14 @@
+*🤖 AI デイリー — 2026-12-25*
+
+• Zhipu が GLM-5.4(754B、Loop Transformer)の重みを Hugging Face で公開した(報道ベース)。
+• Tencent が Hy4.1 flash を open weight で公開、OSWorld 2.1 で 74.9%、API 価格は据え置き(報道ベース)。
+• レバテックの白書で、IT 人材の調達担当者の 57.0% が「AI の普及で自社の IT フリーランス活用は広がる」と予測。
+
+*■ その他のモデル発表*
+• Zhipu が GLM-5.4 の重みを公開、754B で Loop Transformer を使う初の旗艦(報道ベース)
+• Tencent が Hy4.1 flash を open weight で公開、computer use の OSWorld 2.1 で 74.9%(報道ベース)
+
+*■ IT フリーランス市場*
+• 🇯🇵 レバテック「ITフリーランス白書2026」企業編: 調達担当者の 57.0% が AI の普及で IT フリーランス活用は「拡大」と予測
+
+📱 <https://kmaehata.github.io/ai-news-pages/daily/2026-12-25.html|全文を開く>
