@@ -1,0 +1,12 @@
+*🤖 AI デイリー — 2026-12-26*
+
+• Ant Group の inclusionAI が Ling-3.3-flash(560B MoE、25B active)を MIT ライセンスで公開した(報道ベース)。
+• 公取委がフリーランス法違反で CROSS FM(12/24)とポプラ社(12/25)に勧告、報酬の減額・買いたたき・支払遅延を認定(報道ベース)。
+
+*■ その他のモデル発表*
+• inclusionAI(Ant Group)が Ling-3.3-flash を open weight で公開、560B・25B active の multimodal MoE(報道ベース)
+
+*■ IT フリーランス市場*
+• 🇯🇵 公取委がフリーランス法違反で CROSS FM とポプラ社に勧告、報酬の減額・買いたたき・最大188日の支払遅延(報道ベース)
+
+📱 <https://kmaehata.github.io/ai-news-pages/daily/2026-12-26.html|全文を開く>

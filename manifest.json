@@ -1,6 +1,14 @@
 [
  {
   "kind": "daily",
+  "id": "2026-12-26",
+  "date": "2026-12-26",
+  "title": "AI デイリー — 2026-12-26",
+  "path": "daily/2026-12-26.html",
+  "lead": "Ant Group の inclusionAI が Ling-3.3-flash(560B MoE、25B active)を MIT ライセンスで公開した(報道ベース)。"
+ },
+ {
+  "kind": "daily",
   "id": "2026-12-25",
   "date": "2026-12-25",
   "title": "AI デイリー — 2026-12-25",
