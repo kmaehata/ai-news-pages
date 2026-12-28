@@ -1,5 +1,13 @@
 [
  {
+  "kind": "daily",
+  "id": "2026-12-29",
+  "date": "2026-12-29",
+  "title": "AI デイリー — 2026-12-29",
+  "path": "daily/2026-12-29.html",
+  "lead": "Google DeepMind が Gemini Carbon・Neon に暗号解析向けの safeguards を入れ始め、Anthropic・OpenAI と同じく暗号を弱める用途を禁止する方向に。"
+ },
+ {
   "kind": "weekly",
   "id": "2026-W53",
   "date": "2026-12-28",

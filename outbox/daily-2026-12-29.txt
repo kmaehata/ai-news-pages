@@ -1,0 +1,15 @@
+*🤖 AI デイリー — 2026-12-29*
+
+• Google DeepMind が Gemini Carbon・Neon に暗号解析向けの safeguards を入れ始め、Anthropic・OpenAI と同じく暗号を弱める用途を禁止する方向に。
+• Claude Desktop に隠れた端末チェック「Umber Finch」が見つかり、Anthropic が取り除いた(報道ベース)。
+• フリーコンサル白書2026: 希望単価と成約単価はともに約5割が月150万円以上、ただし約6割が部分稼働を望み、案件の約7割は100%稼働を求める。
+
+*■ OpenAI / Anthropic / Google*
+• Google DeepMind が Gemini Carbon・Neon に暗号解析向けの safeguards を導入開始
+• Claude Desktop に隠れた端末チェック「Umber Finch」、指摘を受けて Anthropic が削除(報道ベース)
+
+*■ IT フリーランス市場*
+• 🇯🇵 Groovement「フリーコンサル白書2026」: 希望単価・成約単価ともに約5割が月150万円以上、部分稼働の希望と100%稼働の案件にずれ
+• 🇯🇵 フリーランスボード 12月: AI エンジニア案件は平均月額単価 88.6万円、リモート可が 83.4%
+
+📱 <https://kmaehata.github.io/ai-news-pages/daily/2026-12-29.html|全文を開く>
