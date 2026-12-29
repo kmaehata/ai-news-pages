@@ -1,0 +1,10 @@
+*🤖 AI デイリー — 2026-12-30*
+
+• Anthropic が端末チェックの試験を全員で止めて謝罪、iOS・Android の Claude アプリにも同じ試験のコードがあったと認めた(報道ベース)。
+• OpenAI の Codex Cloud で、iPhone・iPad アプリの動く preview をブラウザで見られるように。Xcode を用意しなくても試せる(報道ベース)。
+
+*■ OpenAI / Anthropic / Google*
+• 続報: Anthropic が Claude の端末チェックの試験を全員で停止して謝罪、iOS・Android アプリにも同じコード(報道ベース)
+• OpenAI の Codex Cloud が、iPhone・iPad アプリの動く preview をブラウザで表示(報道ベース)
+
+📱 <https://kmaehata.github.io/ai-news-pages/daily/2026-12-30.html|全文を開く>
