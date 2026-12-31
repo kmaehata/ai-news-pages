@@ -1,0 +1,13 @@
+*🤖 AI デイリー — 2027-01-01*
+
+• Alphabet が SEC への 8-K で、Gemini 4 Hydrogen・Carbon のコードが盗まれたことを「重大な」サイバー事案として開示した。
+• xAI の Grok 5 が一部の利用者向けに beta 公開、ただし点数は非公開。
+• 年末年始で各社の公式発表はほぼ止まっている。
+
+*■ OpenAI / Anthropic / Google*
+• Alphabet が Gemini 4 のコード流出を SEC に「重大なサイバー事案」として開示(報道ベース)
+
+*■ その他のモデル発表*
+• xAI の Grok 5 が一部の利用者向けに beta 公開(報道ベース)
+
+📱 <https://kmaehata.github.io/ai-news-pages/daily/2027-01-01.html|全文を開く>

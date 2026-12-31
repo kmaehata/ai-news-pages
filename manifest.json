@@ -1,6 +1,14 @@
 [
  {
   "kind": "daily",
+  "id": "2027-01-01",
+  "date": "2027-01-01",
+  "title": "AI デイリー — 2027-01-01",
+  "path": "daily/2027-01-01.html",
+  "lead": "Alphabet が SEC への 8-K で、Gemini 4 Hydrogen・Carbon のコードが盗まれたことを「重大な」サイバー事案として開示した。"
+ },
+ {
+  "kind": "daily",
   "id": "2026-12-30",
   "date": "2026-12-30",
   "title": "AI デイリー — 2026-12-30",
